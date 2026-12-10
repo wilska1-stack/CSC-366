@@ -32,7 +32,8 @@ One row per team per season: 32 teams x 10 seasons (2016-2025) = 320 rows. Each 
 | `cleaning_log.txt` | Every check the cleaning script ran and what it found |
 | `make_excel.py` | Cleaning step 2: builds the formatted Excel workbook |
 | `nfl_spending_clean.xlsx` | Cleaned data as a formatted Excel workbook |
-| `analysis_simple.ipynb` | Notebook with the cleaning, summary statistics and analysis |
+| `analysis.ipynb` | Full analysis notebook (reads the data CSV from this folder) |
+| `analysis_colab.ipynb` | The same notebook set up for Google Colab (downloads the data from GitHub automatically) |
 | `analysis_simple.pdf` | The report: the notebook's code, results and findings as a PDF |
 
 ## Cleaning Summary
@@ -45,7 +46,7 @@ One row per team per season: 32 teams x 10 seasons (2016-2025) = 320 rows. Each 
 ## Results
 The full report with code and charts is in `analysis_simple.pdf`. In short:
 
-**Where the money goes.** On average, teams spend the most on the defensive line (23% of spending on the 8 position groups), the offensive line (20%) and defensive backs (17%). They spend the least on tight ends and running backs (5% each). The average win % is 49.8%, ranging from 0% to 88%.
+**Where the money goes.** On average, teams spend the most on the defensive line (23% of spending on the 8 position groups), the offensive line (20%) and defensive backs (17%). They spend the least on tight ends and running backs (5% each). Per player, quarterbacks are by far the most expensive (about 5.0 million dollars each over the decade, 7.2 million in 2025), and defensive backs take a big share mostly because teams carry about 18 of them. The average win % is 49.8%, ranging from 0% to 88%.
 
 **Does spending more go with winning more?** Yes, but only a little. Teams that spend more than other teams that season tend to win more. The correlation is r = 0.26, a weak positive relationship, and the results are widely scattered.
 
